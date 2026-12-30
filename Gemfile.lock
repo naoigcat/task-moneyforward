@@ -2,7 +2,7 @@ GEM
   remote: https://rubygems.org/
   specs:
     base64 (0.3.0)
-    csv (3.2.6)
+    csv (3.4.0)
     date (3.3.3)
     logger (1.7.0)
     retryable (3.0.5)
